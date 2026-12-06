@@ -1,0 +1,95 @@
+{
+  "languages": [
+    {
+      "id": "cpp",
+      "name": "C++",
+      "short": "C++",
+      "run_mode": "paste",
+      "lessons": 40,
+      "steps": 62,
+      "file": "data/cpp.json",
+      "kb": 126.6
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "short": "Python",
+      "run_mode": "inline",
+      "lessons": 47,
+      "steps": 81,
+      "file": "data/python.json",
+      "kb": 159.1
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "short": "C#",
+      "run_mode": "paste",
+      "lessons": 17,
+      "steps": 17,
+      "file": "data/csharp.json",
+      "kb": 34.2
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "short": "Java",
+      "run_mode": "java",
+      "lessons": 24,
+      "steps": 28,
+      "file": "data/java.json",
+      "kb": 50.8
+    },
+    {
+      "id": "js",
+      "name": "JavaScript",
+      "short": "JS",
+      "run_mode": "node",
+      "lessons": 21,
+      "steps": 27,
+      "file": "data/js.json",
+      "kb": 37.8
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "short": "Go",
+      "run_mode": "paste",
+      "lessons": 18,
+      "steps": 21,
+      "file": "data/go.json",
+      "kb": 33.7
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "short": "PHP",
+      "run_mode": "paste",
+      "lessons": 16,
+      "steps": 19,
+      "file": "data/php.json",
+      "kb": 28.3
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "short": "HTML",
+      "run_mode": "markup",
+      "lessons": 11,
+      "steps": 11,
+      "file": "data/html.json",
+      "kb": 15.9
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "short": "CSS",
+      "run_mode": "markup",
+      "lessons": 8,
+      "steps": 8,
+      "file": "data/css.json",
+      "kb": 12.0
+    }
+  ],
+  "generated_at": "2026-10-25"
+}

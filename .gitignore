@@ -1,0 +1,38 @@
+# ---- 本地杂项 / 浏览器缓存 / 下载 ----
+_chrome_cache/
+_chrome_tmp/
+_dl/
+*.rar
+*.log
+新建文本文档.txt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+build/
+dist/
+
+# ---- 桌面版运行时用户数据（含 API Key、聊天记录、学习进度，切勿提交）----
+cpp_teaching/ai_config.json
+cpp_teaching/ai_history.json
+cpp_teaching/ai_plans.json
+cpp_teaching/calendar.json
+cpp_teaching/drafts.json
+cpp_teaching/progress.json
+cpp_teaching/lang_pref.json
+cpp_teaching/csharp_runner/
+
+# ---- 移动端 ----
+node_modules/
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

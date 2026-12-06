@@ -1,0 +1,20 @@
+{
+  "name": "aicpp-learning",
+  "version": "1.0.0",
+  "description": "九语言编程学习 App",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android",
+    "build:debug": "cd android && gradlew.bat assembleDebug",
+    "build:release": "cd android && gradlew.bat assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.3",
+    "@capacitor/core": "^8.5.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.3",
+    "puppeteer-core": "^25.16.0"
+  }
+}
