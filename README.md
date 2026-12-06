@@ -1,5 +1,7 @@
 # AI 编程学习助手 · 九语言
 
+**简体中文** | [English](README.en.md)
+
 一套面向初学者的编程入门教程：**桌面版**（Python + Tkinter）与 **Android 移动端**（Capacitor）。
 内置 C++ / Python / C# / Java / JavaScript / Go / PHP / HTML / CSS 共 9 门语言、200 余节课，
 每节课包含知识讲解、示例代码与可自动判题的练习，并配有支持**流式输出**的 AI 助教。
